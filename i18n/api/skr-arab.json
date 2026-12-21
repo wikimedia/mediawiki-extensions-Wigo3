@@ -1,0 +1,41 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-query+wigo-summary": "wigo اندراج گھنو",
+	"apihelp-query+wigo-param-month": "صرف ایں مہینے دے ووٹ ڳݨو",
+	"apihelp-query+wigo-param-year": "صرف ایں سال دے ووٹ ڳݨو",
+	"apihelp-query+wigo-param-prefix": "اوہ اندراج واپس کرو جیہناں دیاں id ایں قدر نال شروع تھیندیاں ہِن",
+	"apihelp-query+wigo-param-start": "ایں id توں شروع کرو",
+	"apihelp-query+wigo-param-limit": "کل کتنے اندراج واپس کرݨے ہِن",
+	"apihelp-query+wigovotes-summary": "wigo ووٹ گھنو",
+	"apihelp-query+wigovotes-param-month": "صرف ایں مہینے دے ووٹ ڳݨو",
+	"apihelp-query+wigovotes-param-year": "صرف ایں سال دے ووٹ ڳݨو",
+	"apihelp-query+wigovotes-param-id": "ایں اندراج کیتے ووٹ واپس کرو",
+	"apihelp-query+wigovotes-param-prefix": "اوہ اندراج واپس کرو جیہناں دیاں id ایں قدر نال شروع تھیندیاں ہِن۔ $1id اُتے لکھدے",
+	"apihelp-query+wigovotes-param-start": "شروع ویلا نشان جتھوں واپس کرݨا ہے",
+	"apihelp-query+wigovotes-param-end": "ختم ویلا نشان جتھاں تئیں واپس کرݨا ہے",
+	"apihelp-query+wigovotes-param-continue": "جݙاں ودھ نتیجے موجود ہوون، جاری رکھݨ کیتے ایہ ورتو",
+	"apihelp-query+wigovotes-param-limit": "کل کتنے اندراج واپس کرݨے ہِن",
+	"apihelp-query+wigovotes-param-dir": "ڳول دی سمت (پرانا یا نواں)",
+	"apihelp-query+wigovotes-param-min": "صرف ایندے توں وݙے یا برابر ووٹ واپس کرو",
+	"apihelp-query+wigovotes-param-max": "صرف ایندے توں گھٹ یا برابر ووٹ واپس کرو",
+	"apihelp-wigo-cast-vote-summary": "wigo ووٹ پاؤ",
+	"apihelp-wigo-cast-vote-param-pollid": "منفرد پول شناخت کنندہ",
+	"apihelp-wigo-cast-vote-param-vote": "ووٹ قدر",
+	"apihelp-wigo-cast-vote-param-countoptions": "پول وچ اختیارات دی کل ڳݨتری",
+	"apihelp-wigo-cast-vote-example-1": "اوں پول دے ݙوجھے اختیار کیتے ووٹ پاؤ جیندی ID <code>Birds</code> ہے",
+	"apihelp-wigo-get-my-vote-summary": "ݙتے پول کیتے میݙا ووٹ گھنو",
+	"apihelp-wigo-get-my-vote-param-pollid": "منفرد پول شناخت کنندہ",
+	"apihelp-wigo-get-my-vote-example-1": "اوں پول کیتے میݙا ووٹ گھنو جیندی ID <code>Birds</code> ہے",
+	"apihelp-wigo-invalidate-page-cache-summary": "ووٹ پاوݨ دے بعد صفحہ کیش ختم کرو",
+	"apihelp-wigo-invalidate-page-cache-param-pagename": "اوں صفحے دا ناں جیندا کیش ختم کرݨا ہے",
+	"apihelp-wigo-invalidate-page-cache-example-1": "<code>Foo bar</code> ناں آلے صفحے دا کیش ختم کرو",
+	"apihelp-wigo-vote-updown-summary": "سادہ اُتے/ہیٹھ پول وچ wigo ووٹ پاؤ",
+	"apihelp-wigo-vote-updown-param-pollid": "منفرد پول شناخت کنندہ",
+	"apihelp-wigo-vote-updown-param-vote": "ووٹ قدر",
+	"apihelp-wigo-vote-updown-example-1": "اوں پول تے <code>1</code> (اُتے) ووٹ پاؤ جیندی ID <code>cats</code> ہے",
+	"apihelp-wigo-vote-updown-example-2": "اوں پول تے <code>-1</code> (ہیٹھ) ووٹ پاؤ جیندی ID <code>snakes</code> ہے"
+}
