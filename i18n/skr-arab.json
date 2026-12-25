@@ -1,0 +1,28 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"wigo3-desc": "اُتے/ہیٹھ ووٹ ݙیوݨ دا نظام۔",
+	"wigo-error": "رائے شماری دی شناخت کائنی ہے",
+	"wigo-error-invalid-vote-id": "غلط ووٹ شناخت",
+	"wigo-error-invalidating-cache": "کیش باطل کرݨ ویلے خرابی تھی ڳئی!",
+	"wigo-no-votes": "کوئی ووٹ کائنی",
+	"wigo-votes-total": "کل $1 {{plural:$1|ووٹ|ووٹاں}}",
+	"wigo-votes-total-d": "کل $1 {{plural:$1|ووٹ|ووٹاں}} ($2/$3/$4)",
+	"wigo-vote-distrib": "$1 اُتے، $2 غیر جانبدار، $3 ہیٹھ",
+	"wigo-alt-up": "اُتے",
+	"wigo-alt-down": "ہیٹھ",
+	"wigo-alt-reset": "غیر جانبدار",
+	"wigo-title-up": "اُتے ووٹ ݙیو",
+	"wigo-title-down": "ہیٹھ ووٹ ݙیو",
+	"wigo-title-reset": "غیر جانبدار ووٹ ݙیو",
+	"wigo-multi-vote-button": "ووٹ ݙیو",
+	"wigo-multi-vote-title": "ایں اختیار کیتے ووٹ ݙیوݨ کیتے اتھاں کلک کرو",
+	"wigo-bestof-legend": "اختیار",
+	"wigo-bestof-cutoff": "ووٹ قدر کیتے حد",
+	"wigo-bestof-month": "ݙکھاوݨ کیتے سال تے مہینہ",
+	"wigo-bestof-filter": "کلیدی لفظ نال فلٹر کرو",
+	"wigo-bestof-submit": "بھیجو"
+}
